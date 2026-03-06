@@ -1,11 +1,8 @@
-```markdown
 # Guia de React Native para Projetos Mobile
 
 Este repositório reúne explicações, anotações e exemplos sobre **React Native**, com foco no desenvolvimento de **projetos mobile** utilizando **JavaScript**.
 
 O objetivo é servir como um **guia de estudo** para entender como criar aplicativos móveis, instalar ferramentas, utilizar componentes, organizar layouts e aplicar conceitos importantes do React Native.
-
----
 
 ## Índice
 
@@ -24,8 +21,6 @@ O objetivo é servir como um **guia de estudo** para entender como criar aplicat
 - [Autor](#autor)
 - [Licença](#licença)
 
----
-
 ## O que é React Native
 
 React Native é uma biblioteca criada pelo **Facebook** para desenvolvimento de **aplicativos móveis** utilizando **JavaScript**.
@@ -38,8 +33,6 @@ Com ela é possível desenvolver aplicativos para:
 utilizando **um único código**.
 
 Diferente de soluções híbridas tradicionais, o React Native utiliza **componentes nativos**, garantindo melhor desempenho.
-
----
 
 ## Instalação do Ambiente
 
@@ -56,8 +49,6 @@ ou
 ```bash
 yarn global add expo-cli
 ```
-
----
 
 ## Criando um Projeto
 
@@ -86,8 +77,6 @@ npx expo start --web
 ```
 
 Também é possível abrir o aplicativo no celular utilizando o **Expo Go** e escaneando o QR Code.
-
----
 
 ## Bibliotecas Importantes
 
@@ -125,8 +114,6 @@ npm install react-native-elements
 expo install @expo/vector-icons
 ```
 
----
-
 ## Componentes Básicos
 
 ### View
@@ -156,8 +143,6 @@ Garante que o conteúdo fique dentro da área segura da tela do dispositivo.
 ```javascript
 import { SafeAreaView } from 'react-native';
 ```
-
----
 
 ## Navegação entre Telas
 
@@ -190,8 +175,6 @@ Receber parâmetros:
 const { nome } = route.params;
 ```
 
----
-
 ## Layouts e Estilos
 
 No React Native os estilos são criados utilizando StyleSheet.
@@ -208,8 +191,6 @@ const styles = StyleSheet.create({
   }
 });
 ```
-
----
 
 ## Guia de Flexbox
 
@@ -263,8 +244,6 @@ alignItems: 'center'
 | height | altura |
 | backgroundColor | cor de fundo |
 
----
-
 ## JavaScript no React Native
 
 ### Arrays
@@ -291,8 +270,6 @@ nomes.map((nome, index) => (
 ));
 ```
 
----
-
 ## Principais Hooks
 
 | Hook | Função |
@@ -316,8 +293,6 @@ Atualizando o valor:
 setNome('João');
 ```
 
----
-
 ## Comandos do Expo
 
 | Comando | Função |
@@ -326,8 +301,6 @@ setNome('João');
 | npx expo start | iniciar projeto |
 | npx expo start --web | rodar no navegador |
 | npm install | instalar dependências |
-
----
 
 ## Estrutura do Repositório
 
@@ -350,22 +323,15 @@ react-native-guia
     └── layouts
 ```
 
----
-
 ## Autor
 
 **Jonnas Pedro**
-
-Estudante e desenvolvedor focado em desenvolvimento web e mobile, explorando tecnologias como React, React Native e JavaScript.
-
----
 
 ## Licença
 
 Este projeto está sob a licença MIT.
 
 Você pode utilizar, modificar e distribuir este conteúdo para fins educacionais.
-```
 
 Agora o formato está correto com:
 - Títulos usando `##` em vez de `#` para os títulos principais
