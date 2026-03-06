@@ -6,14 +6,5 @@ Aqui são documentados conceitos como componentes, props, estado, hooks, estrutu
 
 O repositório funciona como um material de apoio para aprendizado e revisão, facilitando a compreensão dos principais conceitos utilizados no desenvolvimento com React.
 
-## Objetivo
 
-Organizar explicações claras e resumidas sobre React para auxiliar no aprendizado e servir como referência durante o desenvolvimento de aplicações web.
-
-## Tecnologias abordadas
-
-* React
-* JavaScript
-* HTML
-* CSS
 
