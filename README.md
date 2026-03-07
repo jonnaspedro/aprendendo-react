@@ -332,9 +332,3 @@ react-native-guia
 Este projeto está sob a licença MIT.
 
 Você pode utilizar, modificar e distribuir este conteúdo para fins educacionais.
-
-Agora o formato está correto com:
-- Títulos usando `##` em vez de `#` para os títulos principais
-- Estrutura hierárquica adequada
-- Formatação consistente
-- Pronto para copiar e colar diretamente no GitHub
